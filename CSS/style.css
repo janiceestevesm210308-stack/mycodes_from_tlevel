@@ -1,0 +1,55 @@
+body{background-color:#FFFFFF;}
+ 
+header{
+	background-color:#BFF2FF;
+	color:fff;
+ 
+}
+
+.portfolio .btn{
+	color:#F7FFF7;
+	background:#2F3061; 
+	text-decoration:none;
+	padding:8px; 
+	border-radius:4px; 
+	display:inline-block;
+}
+
+.portfolio .btn:hover {
+	background: rgba (47, 48; 97, 80%);
+}
+
+.portfolio-item img{
+	overflow: hidden; 
+	max-width: 320px;
+	height:220px;
+	}
+
+.portfolio-item h3{
+	margin-top: 0;
+}
+
+
+/* Information section
+- - - - - - - - - - - - - - -*/
+.information-section{
+	background: #BFF2FF
+
+
+/*Footer CSS
+- - - - - - - - - - - - - - */
+footer{
+
+	background: #BFF2FF;
+	color: #F7FFF7;
+	}
+
+﻿﻿.contact-list{
+	list-style-type: none;
+	padding:0;
+
+﻿﻿contact-list a{
+	padding: 15px;
+	display: inline-block;
+}
+ 
